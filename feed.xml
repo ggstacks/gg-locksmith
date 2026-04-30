@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GG Locksmith - Auto Locksmith News</title>
+    <link>https://{username}.github.io/{repo}</link>
+    <description>Latest auto locksmith news and tips from GG Locksmith in Palm Bay, FL.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 30 Apr 2026 20:20:09 GMT</lastBuildDate>
+    <atom:link href="https://{username}.github.io/{repo}/feed.xml" rel="self" type="application/rss+xml"/>
+    <managingEditor>gglocksmith16@gmail.com (GG Locksmith)</managingEditor>
+    <webMaster>gglocksmith16@gmail.com (GG Locksmith)</webMaster>
+    
+  </channel>
+</rss>
